@@ -1,4 +1,6 @@
-_site
+_site/
+.jekyll-cache/
+*:Zone.Identifier
 .DS_Store
 *.swp
 .sass-cache

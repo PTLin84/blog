@@ -5,6 +5,7 @@ author: kyle
 categories: [ "Technical" ]
 timestamp: "1723849792000"
 language: en
+lang: en
 image: assets/images/article2_img1.jpg
 inline-image0: /assets/images/article2_img0.jpg
 inline-image1: /assets/images/article2_img1.jpg

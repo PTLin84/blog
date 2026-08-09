@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
+{% assign document_language = page.lang | default: site.lang %}
+<html lang="{{ document_language }}">
 
 <head>
     <meta charset="utf-8">
@@ -13,8 +14,6 @@
     <link rel="icon" type="image/png" href="{{ '/android-chrome-512x512.png' | relative_url }}" sizes="512x512">
     <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
     <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
-
-    <title>{{ page.title }} | {{site.name}}</title>
 
     {% seo %}
 
@@ -31,7 +30,7 @@
 
 {% if jekyll.environment == 'production' %}
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FH1Q5J3TC3"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
@@ -93,7 +92,7 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="{{ site.portfolio }}">Portfolio</a>
+                        <a class="nav-link" href="{{ site.portfolio }}" target="_blank" rel="noopener noreferrer">Portfolio</a>
                     </li>
 
                     {% include search-lunr.html %}
@@ -165,7 +164,7 @@
                     {% for category in categories_list %}
                     <a class="mt-1 mb-1"
                         href="{{site.baseurl}}/categories#{{ category | url_escape | strip | replace: ' ', '-' }}">{{
-                        category | camelcase }} ({{ site.tags[category].size }})</a>
+                        category | camelcase }} ({{ site.categories[category].size }})</a>
                     {% endfor %}
                     {% else %}
                     {% for category in categories_list %}

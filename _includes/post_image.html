@@ -1,5 +1,6 @@
 <figure class="{{ include.class }}">
-    <img src="{{ include.src }}" alt="{{ include.alt }}">
+    <img src="{% if include.src contains '://' %}{{ include.src }}{% else %}{{ include.src | relative_url }}{% endif %}"
+        alt="{{ include.alt }}" loading="lazy" decoding="async">
     {% if include.caption %}
     <figcaption>{{ include.caption }}</figcaption>
     {% endif %}

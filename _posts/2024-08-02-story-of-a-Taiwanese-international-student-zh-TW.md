@@ -6,7 +6,7 @@ categories: [ 美國留學, 史丹佛 ]
 timestamp: "1722663051000"
 language: zh
 image: assets/images/article0_img1.jpg
-inline-image0: /assets/images/article0_img0.jpg
+inline-image0: /assets/images/article0_img0.webp
 inline-image1: /assets/images/article0_img1.jpg
 ---
 2021年8月27日，我拿著單程機票隻身踏上飛機，準備展開我的美國留學生活。那時的場景至今仍存放在我記憶中的某個角落，記得我戴著耳機聽著音樂 (其實一半是為了阻隔機上的噪音)，在漆黑的機艙裡，盯著天花板看，思考著未來。

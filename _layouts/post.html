@@ -29,7 +29,8 @@ post_class: post-template
                 <small>
                     <span class="post-info">
                         <span class="post-date">
-                            <time id="post-date-since" class="post-date" datetime="{{ page.timestamp }}">
+                            <time id="post-date-since" class="post-date"
+                                datetime="{{ page.date | date_to_xmlschema }}" data-timestamp="{{ page.timestamp }}">
                                 {{ page.date | date_to_string }}</time>
                             {% if page.last_modified_at %}
                             (Updated: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}"
@@ -91,7 +92,7 @@ post_class: post-template
             <!-- Post Date -->
             <p>
                 <small>
-                    <span class="post-date"><time class="post-date" datetime="{{ page.date | date:" %Y-%m-%d" }}">{{
+                    <span class="post-date"><time class="post-date" datetime="{{ page.date | date: "%Y-%m-%d" }}">{{
                             page.date | date_to_string }}</time></span>
                     {% if page.last_modified_at %}
                     (Updated: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}"
@@ -131,12 +132,12 @@ post_class: post-template
             <!-- Prev/Next -->
             <div class="row PageNavigation d-flex justify-content-between font-weight-bold">
                 {% if page.previous.url %}
-                <a class="prev d-block col-md-6" href="{{ site.absolute_url }}/{{page.previous.url}}"> &laquo;
+                <a class="prev d-block col-md-6" href="{{ page.previous.url | absolute_url }}"> &laquo;
                     {{page.previous.title}}</a>
                 {% endif %}
                 {% if page.next.url %}
                 <a class="next d-block col-md-6 text-lg-right"
-                    href="{{ site.absolute_url }}/{{page.next.url}}">{{page.next.title}} &raquo; </a>
+                    href="{{ page.next.url | absolute_url }}">{{page.next.title}} &raquo; </a>
                 {% endif %}
                 <div class="clearfix"></div>
             </div>
@@ -148,15 +149,15 @@ post_class: post-template
             <div class="row post-top-meta">
                 <div class="col-xs-12 col-md-3 col-lg-2 text-center text-md-left mb-4 mb-md-0">
                     {% if author.avatar %}
-                    <img class="author-thumb" src="{{site.baseurl}}/{{ author.avatar }}"
-                        alt="{{ author.display_name }}">
+                    <img class="author-thumb" src="{{ author.avatar | relative_url }}"
+                        alt="{{ author.display_name }}" loading="lazy" decoding="async">
                     {% else %}
                     <img class="author-thumb" src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=250&d=mm&r=x"
                         alt="{{ author.display_name }}">
                     {% endif %}
                 </div>
                 <div class="col-xs-12 col-md-9 col-lg-10 text-center text-md-left">
-                    <a class="link-dark" href="/about">Written by {{ author.display_name
+                    <a class="link-dark" href="{{ '/about' | relative_url }}">Written by {{ author.display_name
                         }}</a>
                     <!-- <a target="_blank" href="{{ author.twitter }}" class="btn follow">Follow</a> -->
 
@@ -181,7 +182,7 @@ post_class: post-template
             <div style="border-top: 1px solid #eee; padding-top: 24px; text-align: center; color: #555; font-size: 15px;">
                 <p>這篇文章有幫助嗎？或者正在做 AI、新創相關的事？歡迎聯繫！</p>
                 <p>Found this useful? Working on something in AI or startups? I'd love to connect.</p>
-                <a href="{{ site.kyle.linkedin }}" target="_blank" style="margin-right: 16px;">LinkedIn</a>
+                <a href="{{ site.kyle.linkedin }}" target="_blank" rel="noopener noreferrer" style="margin-right: 16px;">LinkedIn</a>
                 <a href="mailto:{{ site.kyle.email }}">{{ site.kyle.email }}</a>
             </div>
         </div>

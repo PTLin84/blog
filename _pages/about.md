@@ -38,8 +38,8 @@ comments: false
 
 <hr>
 
-<a href="{{ site.kyle.linkedin }}" target="_blank">LinkedIn</a> &nbsp;·&nbsp;
-<a href="{{ site.portfolio }}" target="_blank">Portfolio</a> &nbsp;·&nbsp;
+<a href="{{ site.kyle.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;·&nbsp;
+<a href="{{ site.portfolio }}" target="_blank" rel="noopener noreferrer">Portfolio</a> &nbsp;·&nbsp;
 <a href="mailto:ptlin84@alumni.stanford.edu">ptlin84@alumni.stanford.edu</a>
 
 <hr>
@@ -73,8 +73,8 @@ comments: false
 
 <hr>
 
-<a href="{{ site.kyle.linkedin }}" target="_blank">LinkedIn</a> &nbsp;·&nbsp;
-<a href="{{ site.portfolio }}" target="_blank">Portfolio</a> &nbsp;·&nbsp;
+<a href="{{ site.kyle.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;·&nbsp;
+<a href="{{ site.portfolio }}" target="_blank" rel="noopener noreferrer">Portfolio</a> &nbsp;·&nbsp;
 <a href="mailto:ptlin84@alumni.stanford.edu">ptlin84@alumni.stanford.edu</a>
 
 
@@ -84,10 +84,10 @@ comments: false
     <div class="sticky-top sticky-top-80">
       <div class="row post-top-meta">
         <div class="col-xs-12 col-md-12 col-lg-12 text-center text-md-left mb-4 mb-md-0">
-          <img class="author-thumb-lg" src="{{ site.baseurl }}/{{ site.kyle.avatar }}" alt="{{ site.kyle.display_name }}">
+          <img class="author-thumb-lg" src="{{ site.kyle.avatar | relative_url }}" alt="{{ site.kyle.display_name }}" decoding="async">
         </div>
         <div class="col-xs-12 col-md-12 col-lg-12 mt-lg-3 text-center text-md-left">
-          <a target="_blank" class="link-dark" href="{{ site.kyle.web }}">{{ site.kyle.display_name }}</a>
+          <a target="_blank" rel="noopener noreferrer" class="link-dark" href="{{ site.kyle.web }}">{{ site.kyle.display_name }}</a>
           <p style="font-size:14px; line-height:1.8;" class="author-description">
             MLOps Engineer @ TikTok<br>
             Stanford MS · Materials Science<br>

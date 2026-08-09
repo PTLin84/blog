@@ -21,12 +21,16 @@ function timeSince(timestamp) {
 
 // Call the function when DOM is loaded
 document.addEventListener('DOMContentLoaded', function () {
-        // Only execute code relevant to post pages
-        const timeElement = document.getElementById('post-date-since');
-        const timestamp = timeElement.getAttribute('datetime');
+    const timeElement = document.getElementById('post-date-since');
 
-        // Show default post date if author forgot to include timestamp
-        if (timeElement && timestamp) {
-            timeElement.textContent = timeSince(timestamp);
-        }
+    if (!timeElement) {
+        return;
+    }
+
+    const timestamp = Number(timeElement.dataset.timestamp);
+
+    // Keep the exact date rendered by Jekyll when no valid timestamp is provided.
+    if (Number.isFinite(timestamp) && timestamp > 0) {
+        timeElement.textContent = timeSince(timestamp);
+    }
 });
