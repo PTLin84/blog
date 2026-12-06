@@ -11,28 +11,21 @@ comments: false
 
 <h4>你好，我是 Kyle</h4>
 
-<p>我從清大念材料、到史丹佛做固態電池研究，畢業後加入矽谷的新創從零開發 AI 電池管理系統，現在在 TikTok 廣告部門當 MLOps Engineer，負責廣告推薦系統背後的大規模 data pipelines 的穩定性。這個 blog 是我把走過的路、學到的事、看過的書，想清楚後寫下來的地方。</p>
+<p>我從在清大做高熵材料研究，到史丹佛做固態電池研究，畢業後加入矽谷的新創從零開發 AI 電池管理系統，現在在 TikTok 廣告部門做 MLOps Engineer，負責廣告推薦系統背後的系統效率和穩定性。這個 blog 是我把走過的路、學到的事、看過的書，想清楚後寫下來的地方。</p>
 
 <p>我想寫的主題：</p>
 
 <ul>
-  <li>新創 vs. 大公司 — 職涯轉型，以及兩種環境真正教會你的事</li>
-  <li>從 AI Infra 角度看 AI 應用</li>
-  <li>自我成長：書本框架和理論放到真實生活裡的檢驗</li>
-  <li>台灣到矽谷的冒險之路</li>
+  <li>對於科技發展的一些想法</li>
+  <li>自我成長：包含職涯發展和生活哲學</li>
+  <li>分享自己走過的路</li>
 </ul>
 
-<p>寫這個部落格是因為寫作會逼我誠實面對「我到底懂多少」。如果這裡的某篇文章能讓你也獲得些甚麼，那就更棒了。</p>
+<p>寫這個部落格是透過寫作讓自己反思，也分享自己的想法給其他人，如果這些思考或點子能讓你也獲得些甚麼，那就更棒了。</p>
 
-<h5>背景</h5>
+<p>我目前也在北美台灣工程師協會（NATEA）矽谷分會擔任 Board Member，為促進台灣科技圈的人才交流貢獻一點心力。</p>
 
-<p>目前在 TikTok 廣告部門擔任 MLOps Engineer SRE，負責全球大規模即時資料系統的可靠性工程，確保廣告推薦模型能持續即時更新。在此之前任職於 Element Energy（矽谷 Series B 新創），負責電池管理系統的 ML 模型與資料基礎建設。</p>
-
-<p>史丹佛大學材料科學碩士（William Chueh 教授實驗室，固態電池小組）；國立清華大學材料科學學士＋經濟學學士（蔡哲瑋教授實驗室，研究高熵合金）。發表七篇論文，被引用 300+ 次 — <a href="https://scholar.google.com.tw/citations?user=itnDHV0AAAAJ" target="_blank">Google Scholar</a>。</p>
-
-<p>北美台灣工程師協會（NATEA）矽谷分會理事，史丹佛台灣學生會前任會長。</p>
-
-<p>下班後：跑步、攝影、吉他、看書、學習。</p>
+<p>其他興趣：跑步、攝影、重機、吉他、看書、學習、pickleball。</p>
 
 <p>如果這裡的內容對你有共鳴，或你正在做 AI、新創相關的有趣事情，歡迎聯絡。</p>
 
@@ -40,34 +33,28 @@ comments: false
 
 <a href="{{ site.kyle.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;·&nbsp;
 <a href="{{ site.portfolio }}" target="_blank" rel="noopener noreferrer">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://scholar.google.com.tw/citations?user=itnDHV0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> &nbsp;·&nbsp;
 <a href="mailto:ptlin84@alumni.stanford.edu">ptlin84@alumni.stanford.edu</a>
 
 <hr>
 
 <h4>Hi, I'm Kyle</h4>
 
-<p>I went from researching solid-state batteries at Stanford, to building AI battery management systems at a Series B startup, to owning reliability for PB-scale data systems at TikTok Ads. This blog is where I write about what I learn along the way — usually a few months after I've stopped feeling clueless about it.</p>
+<p>My journey has taken me from researching high-entropy materials at National Tsing Hua University to studying solid-state batteries at Stanford. After graduating, I joined a Silicon Valley startup to build AI battery management systems from scratch. I now work as an MLOps Engineer at TikTok Ads, focusing on the efficiency and reliability of the systems behind ads recommendations. This blog is where I reflect on my experiences, what I've learned, and the books I've read, then put those thoughts into words.</p>
 
-<p>Topics I'm drawn to:</p>
+<p>Topics I want to write about:</p>
 
 <ul>
-  <li>Startup vs. big tech — career pivots and what each environment actually teaches you</li>
-  <li>Applied AI from the infrastructure side</li>
-  <li>Self-development — frameworks from books, tested against real life</li>
-  <li>The Taiwan-to-Silicon Valley adventure</li>
+  <li>Thoughts on how technology is evolving</li>
+  <li>Personal growth, including career development and philosophy of life</li>
+  <li>Experiences from my own journey</li>
 </ul>
 
-<p>I write because writing forces me to be honest about what I actually understand. If a post helps you learn something, even better.</p>
+<p>I write this blog to reflect and share my thoughts with others. If any of these reflections or ideas offer you something useful, even better.</p>
 
-<h5>Background</h5>
+<p>I also serve as a board member of the Silicon Valley chapter of the North America Taiwanese Engineering &amp; Science Association (NATEA), doing my part to help people in Taiwan's tech community connect and exchange ideas.</p>
 
-<p>Currently MLOps Engineer at TikTok Ads, where I own reliability for the real-time data systems that keep ads recommendation models training continuously. Previously at Element Energy, building ML and data infrastructure for battery management systems.</p>
-
-<p>MS in Materials Science from Stanford (solid-state batteries, Chueh Lab). BS in Materials Science + BA in Economics from National Tsing Hua University (high-entropy alloys, Professor Che-Wei Tsai's lab). Seven papers, 300+ citations — <a href="https://scholar.google.com.tw/citations?user=itnDHV0AAAAJ" target="_blank">Google Scholar</a>.</p>
-
-<p>Board member at NATEA Silicon Valley. Former President of the Stanford Taiwanese Student Association.</p>
-
-<p>Off-hours: running, photography, guitar, reading, and learning.</p>
+<p>Other interests: running, photography, motorcycling, guitar, reading, learning, and pickleball.</p>
 
 <p>If something here resonates, or you're working on something interesting in AI or startups — I'd like to hear from you.</p>
 
@@ -75,6 +62,7 @@ comments: false
 
 <a href="{{ site.kyle.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;·&nbsp;
 <a href="{{ site.portfolio }}" target="_blank" rel="noopener noreferrer">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://scholar.google.com.tw/citations?user=itnDHV0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> &nbsp;·&nbsp;
 <a href="mailto:ptlin84@alumni.stanford.edu">ptlin84@alumni.stanford.edu</a>
 
 
